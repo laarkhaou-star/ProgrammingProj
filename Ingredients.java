@@ -11,7 +11,7 @@ public class Ingredients
     private String nameOfIngredient;
     private double quantity;
     private int unit;
-
+    
     public Ingredients(String name, double quantity, int unit) // we dont know how to use hashmap so i am proposing this code after the hashmap code. i still saved the hashmap code
     {
         HashMap<String, Double> ingredients = new HashMap<>();

@@ -22,12 +22,14 @@ public class RecipeBook
         recipes.add(new Recipe());
         recipes.add(new Recipe());
         recipes.add(new Recipe());
+        recipes.add(new Recipe());
 
         yearOfPublication = 2026;
         nameOfBook = "Cooking";
         nameOfAuthor = "random name";
 
     }
+
     public void printBookDetails(){
         System.out.println(nameOfBook);
         System.out.println(nameOfAuthor);
@@ -56,18 +58,15 @@ public class RecipeBook
         //System.out.println("Cooked recipes " + CookedRecipe.class);
         //System.out.println("Frozen recipes " + FrozenRecipe.class);
         //System.out.println("Baked recipes " + BakedRecipe.class);
-        // i put these so that they print the recipes by type but im not sure so its a comment for now
-        
+        // I put these so that they print the recipes by type but im not sure so its a comment for now
+
     }
 
-    public void addRecipe(String name) // not sure abt this one
-    {
-     
-    }
     public void topRated() // not sure how it works yet
     {
 
     }
+
     public void searchRecipes(String name)
     {
         for(int i = 0; i < recipes.size(); i++){

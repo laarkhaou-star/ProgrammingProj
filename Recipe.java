@@ -14,23 +14,28 @@ public class Recipe
     protected int rating;
     protected int numberOfServings;
     protected String steps;
-
+    
+    
     /**
      * Constructor for objects of class Recipes
      */
     public Recipe()
     {   
-    
+      
     }
-
     public void rateRecipe()
     {
         
     }
-
-    public void printRecipeDetails()
+    public void printRecipeDetails(String name)
     {
-      
-      
+      //if(nameOfRecipe.equals(name)){
+         // System.out.println( Ingredients.class);}
+         
+    }
+    public void addRecipe(String name) // not sure abt this one
+    {
+        
+
     }
 }
