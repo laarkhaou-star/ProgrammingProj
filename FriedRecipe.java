@@ -7,7 +7,7 @@
  */
 public class FriedRecipe extends Recipe
 {
-    private boolean isDeepFried;
+    private boolean deepFried;
     private double oilAmount;
     private double fryingTime;
     private double fryingTemperature;
@@ -21,7 +21,7 @@ public class FriedRecipe extends Recipe
         
     }
     public boolean isDeepFried(){
-        if(isDeepFried){
+        if(deepFried){
             return true;
         }
         return false;

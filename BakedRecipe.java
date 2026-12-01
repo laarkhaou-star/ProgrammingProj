@@ -9,6 +9,7 @@ public class BakedRecipe extends Recipe
 {
     private double bakingTemperature; // changed bake to baking because it is the same thing as cook to cooking
     private double bakingTime;
+    private boolean baked;
     public BakedRecipe()
     {
         
@@ -18,5 +19,11 @@ public class BakedRecipe extends Recipe
     public void sampleMethod()
     {
 
+    }
+    public boolean isBaked(){//checks if the recipe is baked
+        if(baked){
+            return true;
+        }
+        return false;
     }
 }

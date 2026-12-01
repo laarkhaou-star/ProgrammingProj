@@ -9,6 +9,7 @@ public class FrozenRecipe extends Recipe
 {
     private double freezingTemperature;
     private double freezingTime;
+    private boolean frozen;
     public FrozenRecipe()
     {
        
@@ -17,5 +18,11 @@ public class FrozenRecipe extends Recipe
     public void sampleMethod()
     {
         
+    }
+    public boolean isFrozen(){
+        if(frozen){
+            return true;
+        }
+        return false;
     }
 }

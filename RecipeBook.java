@@ -58,12 +58,13 @@ public class RecipeBook
         //System.out.println("Cooked recipes " + CookedRecipe.class);
         //System.out.println("Frozen recipes " + FrozenRecipe.class);
         //System.out.println("Baked recipes " + BakedRecipe.class);
-        // I put these so that they print the recipes by type but im not sure so its a comment for now
-
+        // I put these so that they print the recipes by type but im not sure 
+        //if its supposed to be here or in recipe class
     }
 
     public void topRated() // not sure how it works yet
     {
+        
 
     }
 
