@@ -11,6 +11,7 @@ public class BakedRecipe extends Recipe
     private double bakingTime;
     public BakedRecipe()
     {
+        
 
     }
     

@@ -7,7 +7,7 @@
  */
 public class FriedRecipe extends Recipe
 {
-    private boolean isDeepFried = false;
+    private boolean isDeepFried;
     private double oilAmount;
     private double fryingTime;
     private double fryingTemperature;
@@ -19,5 +19,11 @@ public class FriedRecipe extends Recipe
     public void sampleMethod()
     {
         
+    }
+    public boolean isDeepFried(){
+        if(isDeepFried){
+            return true;
+        }
+        return false;
     }
 }

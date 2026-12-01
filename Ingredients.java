@@ -10,20 +10,17 @@ public class Ingredients
 {
     private String nameOfIngredient;
     private double quantity;
-    private Unit unit;
+    private int unit;
 
-    public Ingredients() // we dont know how to use hashmap so i am proposing this code after the hashmap code. i still saved the hashmap code
+    public Ingredients(String name, double quantity, int unit) // we dont know how to use hashmap so i am proposing this code after the hashmap code. i still saved the hashmap code
     {
-        //HashMap<String, Double> ingredient = new HashMap<>();
-        public Ingredients(String name, double quantity, Unit unit) {
-        this.nameOfIngredient = name;
+        HashMap<String, Double> ingredients = new HashMap<>();
+        
+        ingredients.put(nameOfIngredient, quantity);
+        
+        nameOfIngredient = name;
         this.quantity = quantity;
         this.unit = unit;
-    }
-    
-    public int sampleMethod(int y)
-    {
-       y=0;
-       return y;
+
     }
 }

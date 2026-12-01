@@ -52,29 +52,33 @@ public class RecipeBook
 
     public void listRecipes()
     {
-
+      System.out.println(recipes);
     }
 
     public void listByType() //come back not sure if needed or how it works
     {
+        
          
     }
 
     public void addRecipe(String name) // not sure abt this one
     {
+        
        
     }
     
     public void topRated() // not sure how it works yet
     {
+        
 
     }
 
     public void searchRecipes(String name)
     {
-        
-        
-        
-
+        for(int i = 0; i < recipes.size(); i++){
+            if(name.equals(recipes)){
+              System.out.println(name);                
+            }
+        }
     }
 }

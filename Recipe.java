@@ -20,16 +20,17 @@ public class Recipe
      */
     public Recipe()
     {   
-
+    
     }
 
     public void rateRecipe()
     {
-
+        
     }
 
     public void printRecipeDetails()
     {
-
+      
+      
     }
 }
