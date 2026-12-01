@@ -22,8 +22,4 @@ public class Ingredients
         this.unit = unit;
 
     }
-    public void scaledRecipe()
-    {
-        
-    }
 }

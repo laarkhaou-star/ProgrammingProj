@@ -38,4 +38,8 @@ public class Recipe
         
 
     }
+    public void scaledRecipe()
+    {
+        
+    }
 }
