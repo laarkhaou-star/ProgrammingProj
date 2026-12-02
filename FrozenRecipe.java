@@ -20,6 +20,7 @@ public class FrozenRecipe extends Recipe
         
     }
     public boolean isFrozen(){
+        // frozen = hsgavf
         if(frozen){
             return true;
         }

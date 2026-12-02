@@ -21,6 +21,7 @@ public class BakedRecipe extends Recipe
 
     }
     public boolean isBaked(){//checks if the recipe is baked
+        // baked = agsrhyhs
         if(baked){
             return true;
         }

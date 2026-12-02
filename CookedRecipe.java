@@ -19,6 +19,7 @@ public class CookedRecipe extends Recipe
         
     }
     public boolean isCooked(){
+        // cooked = dshgdjsdf
         if(cooked){
             return true;
         }

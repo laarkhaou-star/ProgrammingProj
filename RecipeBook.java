@@ -18,8 +18,8 @@ public class RecipeBook
      */
     public RecipeBook()
     {
-        recipes.add(new Recipe());
-        recipes.add(new Recipe());
+        recipes.add(new Recipe("Salad", "side", 3, 2, "1. nanana"+"2. nanana"+"3. nanana"));
+        recipes.add(new Recipe()); //still need to attribute actual values to each argument here
         recipes.add(new Recipe());
         recipes.add(new Recipe());
         recipes.add(new Recipe());
@@ -34,17 +34,6 @@ public class RecipeBook
         System.out.println(nameOfBook);
         System.out.println(nameOfAuthor);
         System.out.println(yearOfPublication );
-    }
-
-    /**
-     * An example of a method - replace this comment with your own
-     *
-     * @param  y  a sample parameter for a method
-     * @return    the sum of x and y
-     */
-    public void rating(double rate)
-    {
-
     }
 
     public void listRecipes()
@@ -64,7 +53,8 @@ public class RecipeBook
 
     public void topRated() // not sure how it works yet
     {
-        
+        // bubble sorting ratings to, input the rating of each recipe
+        // to rank from all 5 star recipes, all 4 star recipes, nanana
 
     }
 

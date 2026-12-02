@@ -21,9 +21,12 @@ public class FriedRecipe extends Recipe
         
     }
     public boolean isDeepFried(){
+        // deepFried = dsgg
         if(deepFried){
             return true;
+        } else {
+            return false;
         }
-        return false;
+        
     }
 }

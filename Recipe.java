@@ -11,7 +11,7 @@ public class Recipe
     // private String typeOfRecipe;  --> we added types of recipes as separate subclasses of the recipe class, so we dont need this one anymore
     // private String ingredients;   --> ingredients wont be a field, it will be its own class, smt abt hashmap or idk
     protected String tag;
-    protected int rating;
+    protected double rating; //changed from int to double
     protected int numberOfServings;
     protected String steps;
 
@@ -19,13 +19,18 @@ public class Recipe
     /**
      * Constructor for objects of class Recipes
      */
-    public Recipe()
+    public Recipe(String nameOfRecipe, String tag, double rating, int numberOfServings, String steps)
     {   
-      
+      this.nameOfRecipe = nameOfRecipe;
+      this.tag = tag;
+      this.rating = rating;
+      this.numberOfServings = numberOfServings;
+      this.steps = steps;
     }
     public void rateRecipe()
     {
-        
+        //get rating and set it, make sure its not negative and make sure it is = or below 5
+        //then rating = double newrating+ rating / 2 (get the average of both)
     }
     public void printRecipeDetails()
     {
@@ -40,6 +45,7 @@ public class Recipe
     }
     public void scaledRecipe()
     {
-        
+        // taking the quantity variable value, dividing it by the amounts of serving
+        // and multiplying it by desired amount of servings
     }
 }
