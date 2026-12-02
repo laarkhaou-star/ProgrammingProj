@@ -42,4 +42,14 @@ public class RecipeTest
     {
         
     }
+
+    @Test
+    public void testRating()
+    {
+        Recipe recipe1 = new Recipe("Cake", "dessert", 5, 10, "gfsdgfjgasdfgjsdfgjh");
+        recipe1.rateRecipe();
+        recipe1.rateRecipe();
+        recipe1.printRecipeDetails();
+        recipe1.printRecipeDetails();
+    }
 }
