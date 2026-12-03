@@ -7,15 +7,16 @@
  */
 public class CookedRecipe extends Recipe
 {
-    // variables d'instance - remplacez l'exemple qui suit par le vôtre
     private double cookingTime;
     private double cookingTemperature;
     private boolean cooked;
+    
     /**
      * Constructeur d'objets de classe CookedRecipe
      */
     public CookedRecipe()
     {
+        
         
     }
     public boolean isCooked(){

@@ -15,11 +15,7 @@ public class FriedRecipe extends Recipe
     {
         
     }
-
-    public void sampleMethod()
-    {
-        
-    }
+    
     public boolean isDeepFried(){
         // deepFried = dsgg
         if(deepFried){

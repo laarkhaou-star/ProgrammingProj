@@ -1,3 +1,4 @@
+import java.util.ArrayList;
 
 /**
  * Write a description of class Recipes here.
@@ -7,13 +8,14 @@
  */
 public class Recipe
 {
-    protected String nameOfRecipe;
+    private ArrayList<Ingredients> ingredients;
+    public String nameOfRecipe;
     // private String typeOfRecipe;  --> we added types of recipes as separate subclasses of the recipe class, so we dont need this one anymore
     // private String ingredients;   --> ingredients wont be a field, it will be its own class, smt abt hashmap or idk
-    protected String tag;
-    protected double rating; //changed from int to double
-    protected int numberOfServings;
-    protected String steps;
+    public String tag;
+    public double rating; //changed from int to double
+    public int numberOfServings;
+    public String steps;
 
     
     /**
@@ -21,6 +23,7 @@ public class Recipe
      */
     public Recipe(String nameOfRecipe, String tag, double rating, int numberOfServings, String steps)
     {   
+      ingredients = new ArrayList<>(); //come back
       this.nameOfRecipe = nameOfRecipe;
       this.tag = tag;
       this.rating = rating;
@@ -31,6 +34,7 @@ public class Recipe
     {
         //get rating and set it, make sure its not negative and make sure it is = or below 5
         //then rating = double newrating+ rating / 2 (get the average of both)
+        
     }
     public void printRecipeDetails()
     {

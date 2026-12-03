@@ -8,18 +8,35 @@ import java.util.HashMap;
  */
 public class Ingredients
 {
-    private String nameOfIngredient;
+    private String name;
     private double quantity;
-    private int unit;
+  
 
-    public Ingredients(String name, double quantity, int unit) // we dont know how to use hashmap so i am proposing this code after the hashmap code. i still saved the hashmap code
+    public Ingredients(double quantity, String name) // we dont know how to use hashmap so i am proposing this code after the hashmap code. i still saved the hashmap code
     {
-        HashMap<String, Double> ingredients = new HashMap<>();
-        ingredients.put(nameOfIngredient, quantity);//not sure if this would put the info in the hashmap though
-        
-        nameOfIngredient = name;
         this.quantity = quantity;
-        this.unit = unit;
+        this.name = name;
+       
 
+    }
+    
+    public double getQuantity()
+    {
+        return quantity;
+    }
+    
+    public String getName()
+    {
+        return name;
+    }
+    
+    public void setQuantity(double quantity)
+    {
+        this.quantity = quantity;
+    }
+
+    public String toString()
+    {
+        return quantity + " " + name;
     }
 }

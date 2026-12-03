@@ -19,11 +19,8 @@ public class RecipeBook
     public RecipeBook()
     {
         recipes.add(new Recipe("Salad", "side", 3, 2, "1. nanana"+"2. nanana"+"3. nanana"));
-        recipes.add(new Recipe()); //still need to attribute actual values to each argument here
-        recipes.add(new Recipe());
-        recipes.add(new Recipe());
-        recipes.add(new Recipe());
-
+        recipes.add(new Recipe()); //still need to attribute actual values to each argument hererecipes.add(new Recipe());
+        
         yearOfPublication = 2026;
         nameOfBook = "Cooking";
         nameOfAuthor = "random name";
