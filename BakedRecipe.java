@@ -9,8 +9,8 @@ public class BakedRecipe extends Recipe
 {
     private double bakingTemperature; // changed bake to baking because it is the same thing as cook to cooking
     private double bakingTime;
-    private boolean baked;
-    public BakedRecipe()
+    private boolean isBaked;
+    public BakedRecipe(String name, int servings, int bakingTime)
     {
         
 
@@ -22,9 +22,11 @@ public class BakedRecipe extends Recipe
     }
     public boolean isBaked(){//checks if the recipe is baked
         // baked = agsrhyhs
-        if(baked){
+        if(isBaked){
             return true;
+        } else {
+            return false;
         }
-        return false;
+        
     }
 }
