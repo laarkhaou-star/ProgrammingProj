@@ -14,21 +14,24 @@ public class Recipe
     // private String ingredients;   --> ingredients wont be a field, it will be its own class, smt abt hashmap or idk
     public String tag;
     public double rating; //changed from int to double
-    public int numberOfServings;
+    public int servings;
     public String steps;
+    private String description; // added a description to describe the recipes 
+    // had to put that so that atleast the bakedrecipe class complie
 
     
     /**
      * Constructor for objects of class Recipes
      */
-    public Recipe(String nameOfRecipe, String tag, double rating, int numberOfServings, String steps)
+    public Recipe(String nameOfRecipe, String tag, double rating, int servings, String steps)
     {   
       ingredients = new ArrayList<>(); //come back
       this.nameOfRecipe = nameOfRecipe;
       this.tag = tag;
       this.rating = rating;
-      this.numberOfServings = numberOfServings;
+      this.servings = servings;
       this.steps = steps;
+      
     }
     public void rateRecipe()
     {
