@@ -14,10 +14,12 @@ public class CookedRecipe extends Recipe
     /**
      * Constructeur d'objets de classe CookedRecipe
      */
-    public CookedRecipe()
+    public CookedRecipe(String nameOfRecipe, String description, double rating, int servings, String steps)
     {
+        super(nameOfRecipe, description, rating, servings, steps);
         
-        
+         this.cookingTemperature = cookingTemperature;
+        this.cookingTime = cookingTime;
     }
     public boolean isCooked(){
         // cooked = dshgdjsdf

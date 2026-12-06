@@ -11,11 +11,14 @@ public class FriedRecipe extends Recipe
     private double oilAmount;
     private double fryingTime;
     private double fryingTemperature;
-    public FriedRecipe()
+    public FriedRecipe(String nameOfRecipe, String description, double rating, int servings, String steps)
+
     {
-        
-    }
-    
+        super(nameOfRecipe, description, rating, servings, steps);
+        this.fryingTemperature = fryingTemperature;
+        this.fryingTime = fryingTime;
+    }//did the same thing anothan did in bakedrecipe class to make the subclasses compile
+
     public boolean isDeepFried(){
         // deepFried = dsgg
         if(deepFried){
@@ -23,6 +26,6 @@ public class FriedRecipe extends Recipe
         } else {
             return false;
         }
-        
+
     }
 }

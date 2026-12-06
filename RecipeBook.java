@@ -64,4 +64,9 @@ public class RecipeBook
             }
         }
     }
+     public void addRecipe(String name) // not sure abt this one// put it in recipebook cause it has the array
+    {
+        
+
+    }
 }

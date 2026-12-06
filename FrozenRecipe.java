@@ -10,8 +10,12 @@ public class FrozenRecipe extends Recipe
     private double freezingTemperature;
     private double freezingTime;
     private boolean frozen;
-    public FrozenRecipe()
+    public FrozenRecipe(String nameOfRecipe, String description, double rating, int servings, String steps)
+    
     {
+        super(nameOfRecipe, description, rating, servings, steps);
+        this.freezingTemperature = freezingTemperature;
+        this.freezingTime = freezingTime;
        
     }
 
