@@ -47,7 +47,8 @@ public class Recipe
     public void printRecipeDetails()
     {
         if(nameOfRecipe.equals(nameOfRecipe)){
-            System.out.println( Ingredients.class);
+            System.out.println( nameOfRecipe );
+
         }
         // for (Recipe r : recipes){
         // r.displayInfo(); //added this to be able to get the displayInfo method from the subclasses but don't know how to make it work
