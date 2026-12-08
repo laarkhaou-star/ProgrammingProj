@@ -12,7 +12,7 @@ public class Ingredients
     private double quantity;
   
 
-    public Ingredients(double quantity, String name) // we dont know how to use hashmap so i am proposing this code after the hashmap code. i still saved the hashmap code
+    public Ingredients(double quantity, String name) 
     {
         this.quantity = quantity;
         this.name = name;

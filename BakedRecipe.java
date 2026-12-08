@@ -35,5 +35,11 @@ public class BakedRecipe extends Recipe
         // baked = agsrhyhs
         return true;
         } 
+         public void displayInfo(){//prints this recipe type details
+        System.out.println("Recipe: " + nameOfRecipe);
+        System.out.println("Bakinging Time: " + bakingTime );
+        System.out.println("Bakinging Temperature: " + bakingTemperature );
+
+    }
         
     }

@@ -11,20 +11,23 @@ public class FrozenRecipe extends Recipe
     private double freezingTime;
     private boolean frozen;
     public FrozenRecipe(String nameOfRecipe, String description, double rating, int servings, String steps)
-    
+
     {
         super(nameOfRecipe, description, rating, servings, steps);
         this.freezingTemperature = freezingTemperature;
         this.freezingTime = freezingTime;
-       
+
     }
 
-    public void sampleMethod()
-    {
-        
-    }
     public boolean isFrozen(){
         // frozen = hsgav
         return true;
+    }
+
+    public void displayInfo(){//prints details of this type 
+        System.out.println("Recipe: " + nameOfRecipe);
+        System.out.println("Freezing Time: " + freezingTime );
+        System.out.println("Freezing Temperature: " + freezingTemperature );
+
     }
 }

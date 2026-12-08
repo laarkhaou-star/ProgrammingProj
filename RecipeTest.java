@@ -47,9 +47,17 @@ public class RecipeTest
     public void testRating()
     {
         Recipe recipe1 = new Recipe("Cake", "dessert", 5, 10, "gfsdgfjgasdfgjsdfgjh");
-        recipe1.rateRecipe();
-        recipe1.rateRecipe();
+        
         recipe1.printRecipeDetails();
         recipe1.printRecipeDetails();
+    }
+    @Test
+     public void rateRecipe(int rate)
+    {
+        //get rating and set it, make sure its not negative and make sure it is = or below 5
+        //then rating = double newrating+ rating / 2 (get the average of both)
+        if((rate < 0)||(rate>5)){
+            System.out.println("Invalid rating");
+        }// the check for validity of the rating
     }
 }

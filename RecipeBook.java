@@ -8,7 +8,8 @@ import java.util.ArrayList;
  */
 public class RecipeBook 
 {
-    public ArrayList<Recipe> recipes = new ArrayList<>();
+    public ArrayList<Recipe> recipes = new ArrayList<>(); 
+
     private int yearOfPublication;
     private String nameOfBook;
     private String nameOfAuthor;
@@ -17,26 +18,35 @@ public class RecipeBook
      * Constructor for objects of class RecipeBook
      */
     public RecipeBook()
+
     {
-        recipes.add(new Recipe("Salad", "side", 3, 2, "1. nanana"+"2. nanana"+"3. nanana"));
-        recipes.add(new Recipe("Cake", " desserts", 3, 5," 1.vkfpo" + "2. karfoi")); 
+
         //still need to attribute actual values to each argument hererecipes.add(new Recipe());
-        
+
         yearOfPublication = 2026;
         nameOfBook = "Cooking";
-        nameOfAuthor = "random name";
+        nameOfAuthor = "eman modnar";
 
+        //put some recipes but they don't get printed it just puts Recipe@5812afbc for some reason. 
+        recipes.add(new Recipe("Salad", "side", 3.0 , 2, "1.get vegetables "+"2. cut vegetables "+"3. add seasoning"));
+        recipes.add(new Recipe("Cake", " desserts", 4.3, 5," 1.get ingredients " + "2. mix ingredients ")); 
+        recipes.add(new Recipe("Fries", " salty", 3.2, 5," 1.vkfpo" + "2. karfoi")); 
+        recipes.add(new Recipe("Chicken", " lunch", 5.0, 5," 1.vkfpo" + "2. karfoi")); 
+        recipes.add(new Recipe("Popsicle", " desserts", 4.7, 5," 1.vkfpo" + "2. karfoi")); 
+        recipes.add(new Recipe("Muffin", " desserts", 3.6, 5," 1.vkfpo" + "2.  karfoi")); 
     }
 
     public void printBookDetails(){
         System.out.println(nameOfBook);
         System.out.println(nameOfAuthor);
-        System.out.println(yearOfPublication );
+        System.out.println(yearOfPublication);
     }
 
     public void listRecipes()
     {
-        System.out.println(recipes);
+        for(Recipe r: recipes){
+            System.out.println(r);
+        }
     }
 
     public void listByType() //come back not sure if needed or how it works
@@ -64,9 +74,9 @@ public class RecipeBook
             }
         }
     }
-     public void addRecipe(String name) // not sure abt this one// put it in recipebook cause it has the array
+
+    public void addRecipe(String name) // not sure abt this one// put it in recipebook cause it has the array
     {
-        
 
     }
 }
