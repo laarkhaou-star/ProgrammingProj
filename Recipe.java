@@ -60,4 +60,7 @@ public class Recipe
         // taking the quantity variable value, dividing it by the amounts of serving
         // and multiplying it by desired amount of servings
     }
+    public String toString(){
+        return "Recipe name " + nameOfRecipe ;
+    }
 }
