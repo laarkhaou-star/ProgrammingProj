@@ -25,7 +25,7 @@ public class Recipe
      */
     public Recipe(String nameOfRecipe, String tag, double rating, int servings, String steps)
     {   
-        ingredients = new ArrayList<>(); //come back
+        //ingredients = new ArrayList<>(); //come back
         this.nameOfRecipe = nameOfRecipe;
         this.tag = tag;
         this.rating = rating;
@@ -48,6 +48,7 @@ public class Recipe
     {
         if(nameOfRecipe.equals(nameOfRecipe)){
             System.out.println( nameOfRecipe );
+            
 
         }
         // for (Recipe r : recipes){
@@ -61,6 +62,7 @@ public class Recipe
         // and multiplying it by desired amount of servings
     }
     public String toString(){
-        return "Recipe name " + nameOfRecipe ;
+        return "Recipe name : " + nameOfRecipe ;
+        
     }
 }
