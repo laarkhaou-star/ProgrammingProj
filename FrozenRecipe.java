@@ -26,8 +26,8 @@ public class FrozenRecipe extends Recipe
 
     public void displayInfo(){//prints details of this type 
         System.out.println("Recipe: " + nameOfRecipe);
-        System.out.println("Freezing Time: " + freezingTime );
-        System.out.println("Freezing Temperature: " + freezingTemperature );
+        System.out.println("Freezing Time: " + freezingTime + " minutes" );
+        System.out.println("Freezing Temperature: " + freezingTemperature + "celsius");
 
     }
 }

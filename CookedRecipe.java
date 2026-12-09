@@ -32,8 +32,8 @@ public class CookedRecipe extends Recipe
 
     public void displayInfo(){//prints details of this type 
         System.out.println("Recipe: " + nameOfRecipe);
-        System.out.println("Cooking Time: " + cookingTime );
-        System.out.println("Cooking Temperature: " + cookingTemperature );
+        System.out.println("Cooking Time: " + cookingTime + " minutes" );
+        System.out.println("Cooking Temperature: " + cookingTemperature + "celsius" );
 
     }
 }

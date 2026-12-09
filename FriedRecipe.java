@@ -30,8 +30,8 @@ public class FriedRecipe extends Recipe
 
     public void displayInfo(){//prints details of this type
         System.out.println("Recipe: " + nameOfRecipe);
-        System.out.println("Frying Time: " + fryingTime );
-        System.out.println("Frying Temperature: " + fryingTemperature );
+        System.out.println("Frying Time: " + fryingTime + " minutes" );
+        System.out.println("Frying Temperature: " + fryingTemperature + "celcius" );
 
     }
 }

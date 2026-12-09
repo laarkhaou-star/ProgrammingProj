@@ -37,8 +37,8 @@ public class BakedRecipe extends Recipe
         } 
          public void displayInfo(){//prints this recipe type details
         System.out.println("Recipe: " + nameOfRecipe);
-        System.out.println("Bakinging Time: " + bakingTime );
-        System.out.println("Bakinging Temperature: " + bakingTemperature );
+        System.out.println("Bakinging Time: " + bakingTime + "minutes" );
+        System.out.println("Bakinging Temperature: " + bakingTemperature + " celcius" );
 
     }
         
