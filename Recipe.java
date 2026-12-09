@@ -46,14 +46,13 @@ public class Recipe
 
     public void printRecipeDetails()
     {
-        if(nameOfRecipe.equals(nameOfRecipe)){
+        //if(nameOfRecipe.equals(nameOfRecipe)){
             System.out.println( nameOfRecipe );
             
 
         }
         // for (Recipe r : recipes){
         // r.displayInfo(); //added this to be able to get the displayInfo method from the subclasses but don't know how to make it work
-    }
 
     public void scaledRecipe()
     {
@@ -61,8 +60,9 @@ public class Recipe
         // taking the quantity variable value, dividing it by the amounts of serving
         // and multiplying it by desired amount of servings
     }
+    
     public String toString(){
-        return "Recipe name : " + nameOfRecipe ;
-        
+        return "Recipe name : " + nameOfRecipe +  "Tags : " + tag;
     }
 }
+
