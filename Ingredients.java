@@ -1,4 +1,3 @@
-import java.util.HashMap;
 
 /**
  * Write a description of class Ingredients here.
@@ -8,13 +7,14 @@ import java.util.HashMap;
  */
 public class Ingredients
 {
-    private String name;
     private double quantity;
-  
+    private String unit;
+    private String name;
 
-    public Ingredients(double quantity, String name) 
+    public Ingredients(double quantity, String unit, String name) 
     {
         this.quantity = quantity;
+        this.unit = unit;
         this.name = name;
        
 
@@ -37,6 +37,6 @@ public class Ingredients
 
     public String toString()
     {
-        return quantity + " " + name;
+        return quantity + " " + unit + " " + name;
     }
 }

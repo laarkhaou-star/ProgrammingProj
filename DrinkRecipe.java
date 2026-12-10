@@ -7,7 +7,7 @@
  */
 public class DrinkRecipe extends Recipe
 {
-   
+    
     public DrinkRecipe(String nameOfRecipe, String description, double rating, int servings, String steps)
 
     {

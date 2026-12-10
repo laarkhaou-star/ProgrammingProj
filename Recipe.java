@@ -62,7 +62,7 @@ public class Recipe
     }
     
     public String toString(){
-        return "Recipe name : " + nameOfRecipe +  "Tags : " + tag;
+        return "Recipe name : " + nameOfRecipe;
     }
 }
 
