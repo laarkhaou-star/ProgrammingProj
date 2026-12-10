@@ -35,9 +35,8 @@ public class RecipeBook
         recipes.add(new Recipe("Muffin", " desserts", 3.6, 5," 1.vkfpo" + "2.  karfoi")); 
     }
 
-    public void main(){//Don't know what to add to the menu or if this is enough.,.
+    public static final void main(){//Don't know what to add to the menu or if this is enough.,.
         System.out.println("Welcome to the book!");
-        printBookDetails();
         System.out.println("To see recipes click listRecipes");
 
         System.out.println("To search a recipe click searchRecipes");
