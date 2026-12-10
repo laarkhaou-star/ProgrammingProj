@@ -23,7 +23,7 @@ public class Recipe
      */
     public Recipe(String nameOfRecipe, String tag, double rating, int servings, String steps)
     {   
-        //ingredients = new ArrayList<>(); //come back
+        ingredients = new ArrayList<>();
         this.nameOfRecipe = nameOfRecipe;
         this.tag = tag;
         this.rating = rating;
@@ -61,6 +61,15 @@ public class Recipe
     
     public String toString(){
         return "Recipe name : " + nameOfRecipe;
+    }
+    
+    public boolean equals(Object obj)
+    {
+        if (obj == null)
+        {
+            return false;
+        }
+        //continu
     }
 }
 

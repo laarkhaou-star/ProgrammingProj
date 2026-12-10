@@ -16,9 +16,9 @@ public class BakedRecipe extends Recipe
         //this.bakingTemperature = bakingTemperature;
        // this.bakingTime = bakingTime;
 
-    public BakedRecipe(String nameOfRecipe, double rating, int servings, String steps) // i was able to fix the compiling error atleast for the baked recipes
+    public BakedRecipe(String nameOfRecipe, String tag, double rating, int servings, String steps) // i was able to fix the compiling error atleast for the baked recipes
     {  
-        super(nameOfRecipe, rating, servings, steps);
+        super(nameOfRecipe, tag, rating, servings, steps);
         this.bakingTemperature = bakingTemperature;
         this.bakingTime = bakingTime;
     }
