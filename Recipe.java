@@ -17,8 +17,6 @@ public class Recipe
     public double rating; //changed from int to double
     public int servings;
     public String steps;
-    protected String description; // added a description to describe the recipes 
-    // had to put that so that atleast the bakedrecipe class compiles
 
     /**
      * Constructor for objects of class Recipes

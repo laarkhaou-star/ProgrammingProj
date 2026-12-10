@@ -9,7 +9,6 @@ public class GrilledRecipe extends Recipe
 {
     private double grillingTime;
     private double grillingTemperature;
-    private boolean grilled;
 
     /**
      * Constructeur d'objets de classe CookedRecipe
@@ -20,14 +19,6 @@ public class GrilledRecipe extends Recipe
 
         this.grillingTemperature = grillingTemperature;
         this.grillingTime = grillingTime;
-    }
-
-    public boolean isGrilled(){
-        // cooked = dshgdjsdf
-        if(grilled){
-            return true;
-        }
-        return false;
     }
 
     public void displayInfo()
