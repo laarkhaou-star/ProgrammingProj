@@ -26,13 +26,18 @@ public class RecipeBook
         nameOfBook = "Cool CookBook";
         nameOfAuthor = "Bobby Bob";
 
-        //put some recipes but they don't get printed it just puts Recipe@5812afbc for some reason. 
         recipes.add(new Recipe("Salad", "side", 3.0 , 2, "1.get vegetables "+"2. cut vegetables "+"3. add seasoning"));
         recipes.add(new Recipe("Cake", "desserts", 4.3, 5," 1.get ingredients " + "2. mix ingredients ")); 
         recipes.add(new Recipe("Fries", "salty", 3.2, 5," 1.smt1" + "2. smt2")); 
         recipes.add(new Recipe("Chicken", "lunch", 5.0, 5," 1.smt11" + "2. smt12")); 
         recipes.add(new Recipe("Popsicle", "desserts", 4.7, 5," 1.another1" + "2. another2")); 
         recipes.add(new Recipe("Muffin", "desserts", 3.6, 5," 1.sample1" + "2.  sample2")); 
+        
+        // adding ingredients into recipes 
+        recipes.get(1).addIngredient(new Ingredients(200, "g", "Flour")); //no need for space
+        //before the name or after unit because print in scaledRecipe in Recipe class, already puts a space
+        recipes.get(1).addIngredient(new Ingredients(100, "g", "Sugar"));
+        recipes.get(1).addIngredient(new Ingredients(2, "units", "Eggs"));
     }
 
     public void main(){//not functional for now, to remove
@@ -144,5 +149,18 @@ public class RecipeBook
         
         recipes.add(recipe);
         System.out.println("New recipe added!");
+    }
+    
+    public void scaleRecipe(String name, int newServings)
+    {
+        for (int i = 0; i < recipes.size(); i++)
+        {
+            if (recipes.get(i).nameOfRecipe.equalsIgnoreCase(name))
+            {
+                recipes.get(i).scaledRecipe(newServings);
+                return;
+            }
+        }
+        System.out.println("Recipe not found");
     }
 }

@@ -25,6 +25,11 @@ public class Ingredients
         return quantity;
     }
     
+    public String getUnit()
+    {
+        return unit;
+    }
+    
     public String getName()
     {
         return name;

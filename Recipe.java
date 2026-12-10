@@ -50,12 +50,19 @@ public class Recipe
     public void printRecipeDetails()
     {
         //if(nameOfRecipe.equals(nameOfRecipe)){
-        System.out.println("Name : " + nameOfRecipe );
+        System.out.println("Name : " + nameOfRecipe);
         System.out.println("Tag : " + tag);
-        System.out.println("Rating : " + rating );
-        System.out.println("Servings : " + servings );    
+        System.out.println("Rating : " + rating);
+        System.out.println("Servings : " + servings);    
         System.out.println("Steps : " + steps);
+        System.out.println("Ingredients : ");
+        for (int i = 0; i < ingredients.size(); i++) //for each ingredient element
+        {
+            System.out.println(ingredients.get(i));
+            //displays as string cuz we have a toString method in Ingredients class
+            //that knows to display the infos as string
         }
+    }
         // for (Recipe r : recipes){
         // r.displayInfo(); //added this to be able to get the displayInfo method from the subclasses but don't know how to make it work
 
@@ -63,9 +70,28 @@ public class Recipe
     {
         // taking the quantity variable value, dividing it by the amounts of serving
         // and multiplying it by desired amount of servings
+        if (newServings <= 0)
+        {
+            System.out.println("Invalid number of servings");
+        }
+        else
+        {
+            for (int i = 0; i < ingredients.size(); i++)
+            {                    //gets current ingredient, gets quantity
+                double newQuantity = (ingredients.get(i).getQuantity()/servings)*newServings;
+                System.out.println(newQuantity + " " + ingredients.get(i).getUnit() + " " + ingredients.get(i).getName());
+                //prints the new quantity w the unit and the name of ingredient
+            }
         
-        System.out.println("Original servings " + servings);
-        System.out.println("New servings : " + newServings);
+            System.out.println("Original servings " + servings);
+            System.out.println("New servings : " + newServings);
+        }
+    }
+    
+    public void addIngredient(Ingredients ingredient)
+    {
+        ingredients.add(ingredient); //needs an ingredient object and then when 
+        //this method is called, it adds the ingredient object to the recipes ingred list
     }
     
     public String toString(){

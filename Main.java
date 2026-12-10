@@ -17,6 +17,7 @@ public class Main
        
        while (choice != 9) //cuz 9 is the exit option
        {
+           System.out.println(" "); //skip a line
            System.out.println("Recipe Book");
            System.out.println(" ");//skip line
            System.out.println("0. Print book details");
@@ -27,8 +28,8 @@ public class Main
            System.out.println("5. Print recipe details");
            System.out.println("6. Rate a recipe");
            System.out.println("7. Add a new recipe");
+           System.out.println("8. Scale a recipe");
            System.out.println("9. Exit"); 
-           //scaling method
            
            System.out.println(" "); //skip line
            System.out.println("Enter your choice : ");
@@ -102,6 +103,19 @@ public class Main
                
                Recipe newRecipe = new Recipe(name, tag, rating, servings, steps);
                book.addRecipe(newRecipe);
+           }
+           else if (choice==8)
+           {
+               System.out.println("Available recipes : ");
+               book.listRecipes(); //list the options
+               
+               System.out.println("Enter recipe name : ");
+               String name = input.nextLine();
+               
+               System.out.println("Enter a new number of servings : ");
+               int newServings = input.nextInt();
+               
+               book.scaleRecipe(name, newServings);
            }
            else if (choice == 9)
            {
