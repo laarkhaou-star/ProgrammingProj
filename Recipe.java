@@ -101,5 +101,5 @@ public class Recipe
     public boolean equals(Recipe other)
     {
         return nameOfRecipe.equals(other.nameOfRecipe);
-    } //
+    } // compares 2 recipes by their names to check if theyre the same recipe
 }
