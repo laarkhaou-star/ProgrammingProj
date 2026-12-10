@@ -77,5 +77,3 @@ public class Recipe
         return nameOfRecipe.equals(other.nameOfRecipe);
     } //
 }
-
-
