@@ -7,6 +7,7 @@
  */
 public class DrinkRecipe extends Recipe
 {
+    public boolean alcoholic;
     
     public DrinkRecipe(String nameOfRecipe, String description, double rating, int servings, String steps)
 
