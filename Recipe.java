@@ -33,43 +33,49 @@ public class Recipe
        
     }
 
-    public void rateRecipe(int rate)
+    public void rateRecipe(double rate)
     {
         //get rating and set it, make sure its not negative and make sure it is = or below 5
         //then rating = double newrating+ rating / 2 (get the average of both)
-        if((rate < 0)||(rate>5)){
-            System.out.println("Invalid rating");
+        if((rate >= 0)&&(rate<=5)){
+            rating = (rating + rate)/2; //doing the average of the ratings
+            System.out.println("New average rating : " + rating);
+        }
+        else
+        {
+            System.out.println("Invalid rating. Enter a number from 0 to 5");
         }// the check for validity of the rating
     }
 
     public void printRecipeDetails()
     {
         //if(nameOfRecipe.equals(nameOfRecipe)){
-            System.out.println( nameOfRecipe );
-            
-
+        System.out.println("Name : " + nameOfRecipe );
+        System.out.println("Tag : " + tag);
+        System.out.println("Rating : " + rating );
+        System.out.println("Servings : " + servings );    
+        System.out.println("Steps : " + steps);
         }
         // for (Recipe r : recipes){
         // r.displayInfo(); //added this to be able to get the displayInfo method from the subclasses but don't know how to make it work
 
-    public void scaledRecipe()
+    public void scaledRecipe(int newServings)
     {
-
         // taking the quantity variable value, dividing it by the amounts of serving
         // and multiplying it by desired amount of servings
+        
+        System.out.println("Original servings " + servings);
+        System.out.println("New servings : " + newServings);
     }
     
     public String toString(){
         return "Recipe name : " + nameOfRecipe;
     }
     
-    public boolean equals(Object obj)
+    public boolean equals(Recipe other)
     {
-        if (obj == null)
-        {
-            return false;
-        }
-        //continu
-    }
+        return nameOfRecipe.equals(other.nameOfRecipe);
+    } //
 }
+
 
